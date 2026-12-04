@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: M.S. Student in Mathematics, <a href="https://www.ysu.edu.cn/">Yanshan University</a>
 
